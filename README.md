@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Retail demand analysis, feature engineering, forecasting experiments and inventory planning.  
+> **Core stack:** Python · Pandas · scikit-learn · XGBoost · MySQL · Power BI  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # Demand Forecasting and Inventory Optimization
 
 ## 1. Project Overview
